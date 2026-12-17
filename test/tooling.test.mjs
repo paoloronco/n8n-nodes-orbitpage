@@ -5,7 +5,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { ESLint } from 'eslint';
-import { n8nCommunityNodesPlugin } from '@n8n/eslint-plugin-community-nodes';
+import { n8nCommunityNodesPlugin } from '../scripts/lint-tools/index.mjs';
 import { describe, expect, it } from 'vitest';
 
 const require = createRequire(import.meta.url);

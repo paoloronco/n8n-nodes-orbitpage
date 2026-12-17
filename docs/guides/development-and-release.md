@@ -30,6 +30,12 @@ npm ci
 npm run dev
 ```
 
+Lint and test commands install the official community rules from the private
+lockfile in `scripts/lint-tools`. This keeps the patched parser dependencies
+local to development. The plugin uses ESLint and the workflow SDK from the
+root installation. Run `npm run lint:install` before using ESLint directly
+in an editor. The published node contains no lint tools or dependency overrides.
+
 The package still supports Node.js 22.22 and CI checks both runtime versions.
 The workflow SDK's native `isolated-vm` dependency requires Node.js 24, so
 `npm ci --engine-strict` fails on Node.js 22. Passing the node's loading and

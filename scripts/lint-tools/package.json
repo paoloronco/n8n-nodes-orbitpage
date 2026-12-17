@@ -1,0 +1,13 @@
+{
+  "name": "orbitpage-node-lint-tools",
+  "private": true,
+  "devDependencies": {
+    "@n8n/eslint-plugin-community-nodes": "1.2.1"
+  },
+  "overrides": {
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "11.0.10"
+    },
+    "semver@7": "7.8.6"
+  }
+}
