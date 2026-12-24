@@ -88,7 +88,7 @@
     "eslint-import-resolver-typescript": "4.4.5",
     "eslint-plugin-import-x": "4.18.1",
     "eslint-plugin-n8n-nodes-base": "1.16.7",
-    "n8n-workflow": "2.49.6",
+    "n8n-workflow": "3.7.3",
     "prettier": "3.8.3",
     "typescript": "5.9.3",
     "typescript-eslint": "8.74.0",
